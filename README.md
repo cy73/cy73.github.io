@@ -116,19 +116,25 @@
 
 
 🎯 两个MP3的完整可播放直链
+
 - 已经直接生成了打开即播的直链，粘贴到浏览器新标签页就能直接唤起音频播放器，不会触发下载：
 
 - 1.stumblinin.mp3 原生直链
 - https://cy73.github.io/music/stumblinin.mp3
-<br>- 2.Be My Guest.mp3 原生直链
+ 
+- 2.Be My Guest.mp3 原生直链
 - https://cy73.github.io/music/Be%20My%20Guest.mp3
+  
 - 注：文件名里的空格会被浏览器自动转义为%20，不影响正常播放。
 
-⚡ 国内加速版直链
-- 搭配jsDelivr免费CDN加速，国内访问加载速度会大幅提升，同样支持直接在线播放：
 
-- 1.stumblinin.mp3 加速链接
-- https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/music/stumblinin.mp3
+⚡ 国内加速版直链
+
+搭配jsDelivr免费CDN加速，国内访问加载速度会大幅提升，同样支持直接在线播放：
+
+1.stumblinin.mp3 加速链接
+
+https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/music/stumblinin.mp3
 
 2.Be My Guest.mp3 加速链接
 
