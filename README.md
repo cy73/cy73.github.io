@@ -89,13 +89,13 @@
 ‌- 4.Public/Private‌：必须选 ‌Public‌（公开），否则别人打不开。
 - 5.勾选 ‌Add a README file‌（方便后续操作）。
 - 6.点击绿色按钮 ‌Create repository‌。
-
+<br>
 第二步：上传 MP3 文件
 - 1.进入你刚创建的仓库页面。
 - 2.点击页面上的 ‌Add file‌ 按钮，选择 ‌Upload files‌。
 - 3.把你的 .mp3 文件拖进去，或者点击选择文件。
 - 4.拉到页面最下方，点击绿色的 ‌Commit changes‌ 按钮。此时，文件已经存到 GitHub 了，但现在的链接打开通常会变成下载。
-
+<br>
 第三步：开启“直接播放”功能（关键步骤）
 - 这是最重要的一步，很多人漏掉这一步，导致链接只能下载。
 
@@ -107,32 +107,32 @@
 -  点击 ‌Save‌ 保存。
 ‌- 4.等待 1-2 分钟‌。刷新页面，你会看到顶部出现一行字：
 - Your site is live at https://你的用户名.github.io/my-music/
-
+<br>
 第四步：获取最终播放链接
 - 现在，你的 MP3 可以通过以下格式直接播放了：
-
+<br>
 - https://你的用户名.github.io/仓库名/文件名.mp3
 - 能直接播放的链接‌就是：https://cy73.github.io/music/Be%20My%20Guest.mp3
-
-
+<br>
+<br>
 
 🎯 两个MP3的完整可播放直链
 - 已经直接生成了打开即播的直链，粘贴到浏览器新标签页就能直接唤起音频播放器，不会触发下载：
-
+<br>
 - 1.stumblinin.mp3 原生直链
 - https://cy73.github.io/music/stumblinin.mp3
-
+<br>
 - 2.Be My Guest.mp3 原生直链
 - https://cy73.github.io/music/Be%20My%20Guest.mp3
 - 注：文件名里的空格会被浏览器自动转义为%20，不影响正常播放。
-
-
+<br>
+<br>
 ⚡ 国内加速版直链
 - 搭配jsDelivr免费CDN加速，国内访问加载速度会大幅提升，同样支持直接在线播放：
-
+<br>
 - 1.stumblinin.mp3 加速链接
 - https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/music/stumblinin.mp3
-
+<br>
 - 2.Be My Guest.mp3 加速链接
 - https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/music/Be%20My%20Guest.mp3
 
