@@ -1,7 +1,7 @@
 # ![Markdown](https://github.com/adam-p/markdown-here/wiki)
 
 ### 目录
-  [iframe](#iframe)、[语法](#语法)、[音乐](#音乐)、[热辣滚烫](#热辣滚烫 )、[添加mp3](#添加mp3)
+  [iframe](#iframe)、[语法](#语法)、[音乐](#音乐)、[添加mp3](#添加mp3)
 ### 摘要🎆
   GitHub个人主页，官方称呼是profile，是一个以markdown脚本语言编写的个人GitHub展示主页面，<br> README文件后缀名为md；md是markdown的缩写，markdown是一种编辑博客的语言。<br>.md 文件是 markdown 文件，使用的是 Markdown 语言。<br>
 如果你还不了解这个语言，可以去看 [语法](#语法)。<br>我经常去的几个网站[Google][1]、[菜鸟教程][2]。
