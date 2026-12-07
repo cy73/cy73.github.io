@@ -1,4 +1,4 @@
-# ![Markdown](https://camo.githubusercontent.com/04dfaff5144fdc354a5be310db5b15311171e50dc2c7e88c60f0fb290cc77766/68747470733a2f2f7261772e6769746875622e636f6d2f6164616d2d702f6d61726b646f776e2d686572652f6d61737465722f7372632f636f6d6d6f6e2f696d616765732f69636f6e34382e706e67) [Markdown](https://github.com/adam-p/markdown-here/wiki)
+# ![Markdown](https://github.com/adam-p/markdown-here/wiki)
 
 ### 目录
   [iframe](#iframe)、[语法](#语法)、[音乐](#音乐)、[热辣滚烫](#热辣滚烫 )、[添加mp3](#添加mp3)
@@ -65,15 +65,6 @@
 *给图片设置大小*
 
 <img src="https://user-images.githubusercontent.com/23727056/87433896-78ae9700-c607-11ea-9ca6-9cdbe3f67998.jpg" width="500" height="auto">
-
-### 热辣滚烫  
-[![热辣滚烫](https://p2.music.126.net/cuvJ0rksfCvpmQ7EUfewAQ==/109951169336132936.jpg?param=140y140)](https://www.88mv.org/vod-play-id-241896-src-1-num-1.html) 
-
-  热辣滚烫[m3u8](https://hnzy.bfvvs.com/play/meppnM6e/index.m3u8)
-
-  热辣滚烫[88影视网](https://www.88mv.org/?ref=88ys.cn )              
-
-  热辣滚烫[播放](https://zj.jsjinfu.com:8443?url=88ys_9feeOIdVRJWEyQx6fA3y3O209tabinkF6SK9rXglQvSbtspajL%2B7mh0hjgHXny9MYJh5RQlGwY96ph9EsAkZuOvcP73uQGl0Gb79Lw)
 
 - [Frankie_美国乡村音乐 I Ve Never Been To Me](https://github.com/cy73/cy73.github.io/assets/160321595/b77f9a14-46fa-4c6c-8a92-d66ed1f95c51)
 - [sealed with a kiss - 以吻封箴 演唱-布莱恩.海兰](https://github.com/cy73/cy73.github.io/assets/160321595/ea365889-0bf6-4f64-9cba-99ccacc04f11)
