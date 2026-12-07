@@ -103,7 +103,7 @@
 - 现在，你的 MP3 可以通过以下格式直接播放了：
 
 - https://你的用户名.github.io/仓库名/文件名.mp3
-- 能直接播放的链接‌就是：https://cy73.github.io/music/Be%20My%20Guest.mp3
+- 能直接播放的链接‌就是：https://cy73.github.io/Music/Be%20My%20Guest.mp3
 
 
 🎯 两个MP3的完整可播放直链
