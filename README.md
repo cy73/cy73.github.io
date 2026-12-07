@@ -71,7 +71,7 @@
 - [Be My Guest](https://cy73.github.io/music/Be%20My%20Guest.mp3)  
 
                          
-### 添加mp3
+### 🚀 添加mp3
 
 第一步：准备仓库（只需做一次）
 - 1.登录 GitHub.com。
@@ -110,11 +110,11 @@
 
 - 已经直接生成了打开即播的直链，粘贴到浏览器新标签页就能直接唤起音频播放器，不会触发下载：
 
-- 1.stumblinin.mp3 原生直链
-- https://cy73.github.io/music/stumblinin.mp3
+- 1.Connie_Francis-Frankie-kugou.mp3 原生直链
+- https://cy73.github.io/Music/Connie_Francis-Frankie-kugou.mp3
  
-- 2.Be My Guest.mp3 原生直链
-- https://cy73.github.io/music/Be%20My%20Guest.mp3
+- 2.牛仔舞曲kugou.mp3 原生直链
+- https://cy73.github.io/Music/牛仔舞曲kugou.mp3
   
 - 注：文件名里的空格会被浏览器自动转义为%20，不影响正常播放。
 
@@ -123,13 +123,12 @@
 
 搭配jsDelivr免费CDN加速，国内访问加载速度会大幅提升，同样支持直接在线播放：
 
-1.stumblinin.mp3 加速链接
+1.Connie_Francis-Frankie-kugou.mp3 加速链接 （3个链接 打不开换一个）
 
-https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/music/stumblinin.mp3
+    https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/Music/Connie_Francis-Frankie-kugou.mp3 <br>
+ https://fastly.jsdelivr.net/gh/cy73/cy73.github.io@main/Music/Connie_Francis-Frankie-kugou.mp3 <br>
+  https://gcore.jsdelivr.net/gh/cy73/cy73.github.io@main/Music/Connie_Francis-Frankie-kugou.mp3 <br>
 
-2.Be My Guest.mp3 加速链接
-
-https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/music/Be%20My%20Guest.mp3
 
 
 
