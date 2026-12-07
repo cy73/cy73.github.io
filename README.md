@@ -123,7 +123,7 @@
 
 搭配jsDelivr免费CDN加速，国内访问加载速度会大幅提升，同样支持直接在线播放：
 
-1.Connie_Francis-Frankie-kugou.mp3 加速链接 （3个链接 打不开换一个）
+- 1.Connie_Francis-Frankie-kugou.mp3 加速链接 （3个链接 打不开换一个）
 
     https://cdn.jsdelivr.net/gh/cy73/cy73.github.io@main/Music/Connie_Francis-Frankie-kugou.mp3 <br>
  https://fastly.jsdelivr.net/gh/cy73/cy73.github.io@main/Music/Connie_Francis-Frankie-kugou.mp3 <br>
